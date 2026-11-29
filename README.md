@@ -1,4 +1,4 @@
-# Networkwalks Week 4 – Web Application Penetration Testing
+# Web Application Penetration Testing
 
 ### Mediroza General Hospital | Black-Box Security Assessment
 
